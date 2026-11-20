@@ -1,0 +1,13 @@
+model,seed,config,inner_best_epoch,inner_2013_mape,inner_stop_reason,mape_2014,mae_2014
+tft,42,"{'window': 336, 'width': 32, 'weather': True, 'lr': 0.002, 'holidays': True}",67.0,2.0428795712061376,patience,2.0112017318779,163.30713702866365
+tft,43,"{'window': 336, 'width': 32, 'weather': True, 'lr': 0.002, 'holidays': True}",47.0,2.0830832766703624,patience,2.0994326554621696,169.48345420077948
+tft,44,"{'window': 336, 'width': 32, 'weather': True, 'lr': 0.002, 'holidays': True}",47.0,2.000638923010252,patience,1.9563613176772205,158.12330036097137
+tft,mean_forecast,,,,,1.8440817084799357,149.64609030631658
+tcn,42,"{'window': 480, 'width': 32, 'weather': True, 'lr': 0.001, 'holidays': True}",86.0,2.844190763447767,patience,2.4814683440157075,199.18048875838326
+tcn,43,"{'window': 480, 'width': 32, 'weather': True, 'lr': 0.001, 'holidays': True}",73.0,2.7532764813214925,patience,2.4805544258561287,197.73384124839467
+tcn,44,"{'window': 480, 'width': 32, 'weather': True, 'lr': 0.001, 'holidays': True}",75.0,2.5947738757051337,patience,2.3843027028190513,189.03387618391483
+tcn,mean_forecast,,,,,2.205032693522975,176.36753354261796
+lstm,42,"{'window': 336, 'width': 32, 'weather': True, 'lr': 0.002, 'holidays': True}",63.0,2.2403446669600826,patience,2.109704936062246,168.34930412564213
+lstm,43,"{'window': 336, 'width': 32, 'weather': True, 'lr': 0.002, 'holidays': True}",59.0,2.2038380456813362,patience,2.410303244317712,192.10090676838075
+lstm,44,"{'window': 336, 'width': 32, 'weather': True, 'lr': 0.002, 'holidays': True}",52.0,2.228316624079025,patience,2.261452080431244,179.0228219668593
+lstm,mean_forecast,,,,,2.152494532580539,171.1284939440639

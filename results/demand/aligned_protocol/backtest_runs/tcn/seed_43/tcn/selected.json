@@ -1,0 +1,13 @@
+{
+  "model": "tcn",
+  "config": {
+    "window": 480,
+    "width": 32,
+    "weather": true,
+    "lr": 0.001,
+    "holidays": true
+  },
+  "refit_epochs": 75,
+  "refit_seed": 43,
+  "device": "cpu"
+}

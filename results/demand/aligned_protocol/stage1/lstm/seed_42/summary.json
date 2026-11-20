@@ -1,0 +1,16 @@
+{
+  "model": "lstm",
+  "seed": 42,
+  "config": {
+    "window": 336,
+    "width": 32,
+    "weather": true,
+    "lr": 0.002,
+    "holidays": true
+  },
+  "inner_best_epoch": 63,
+  "inner_2013_mape": 2.2403446669600826,
+  "inner_stop_reason": "patience",
+  "mape_2014": 2.109704936062246,
+  "mae_2014": 168.34930412564213
+}

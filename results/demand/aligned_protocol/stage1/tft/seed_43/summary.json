@@ -1,0 +1,16 @@
+{
+  "model": "tft",
+  "seed": 43,
+  "config": {
+    "window": 336,
+    "width": 32,
+    "weather": true,
+    "lr": 0.002,
+    "holidays": true
+  },
+  "inner_best_epoch": 47,
+  "inner_2013_mape": 2.0830832766703624,
+  "inner_stop_reason": "patience",
+  "mape_2014": 2.0994326554621696,
+  "mae_2014": 169.48345420077948
+}

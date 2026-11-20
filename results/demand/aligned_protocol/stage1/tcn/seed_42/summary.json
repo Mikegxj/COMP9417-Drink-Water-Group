@@ -1,0 +1,16 @@
+{
+  "model": "tcn",
+  "seed": 42,
+  "config": {
+    "window": 480,
+    "width": 32,
+    "weather": true,
+    "lr": 0.001,
+    "holidays": true
+  },
+  "inner_best_epoch": 86,
+  "inner_2013_mape": 2.844190763447767,
+  "inner_stop_reason": "patience",
+  "mape_2014": 2.4814683440157075,
+  "mae_2014": 199.18048875838326
+}

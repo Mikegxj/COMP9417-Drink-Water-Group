@@ -1,0 +1,17 @@
+{
+  "config": {
+    "window": 336,
+    "width": 32,
+    "weather": true,
+    "lr": 0.002,
+    "holidays": true
+  },
+  "seed": 43,
+  "device": "cpu",
+  "mape": 2.0830832766703624,
+  "mae": 171.29172697720463,
+  "best_epoch": 47,
+  "epochs_run": 67,
+  "stop_reason": "patience",
+  "elapsed_seconds": 2392.281912248989
+}

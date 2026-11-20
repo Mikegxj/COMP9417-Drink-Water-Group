@@ -1,0 +1,23 @@
+{
+  "model": "N-BEATSx exp2 + solar, 8 networks (seeds 42-49) averaged, 39 refit epochs",
+  "config": {
+    "window": 480,
+    "width": 128,
+    "weather": true,
+    "lr": 0.001,
+    "holidays": true,
+    "solar": true
+  },
+  "detector": "rolling 28-day mean daily MAPE of the averaged forecast > quantile q of its 2014 values",
+  "calibration": "same 8-network model fitted on 2010-2013 (39 epochs), evaluated on 2014",
+  "quantiles": [
+    0.95,
+    0.9,
+    0.99
+  ],
+  "main_quantile": 0.95,
+  "max_retrains": 6,
+  "min_gap_days": 180,
+  "retrain_window": "four years up to the signal day",
+  "initial_fit": "frozen backtest 2010-2014 fits"
+}
